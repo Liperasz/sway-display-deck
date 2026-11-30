@@ -3,7 +3,6 @@ name = "sway-display-deck"
 version = "0.1.0"
 edition = "2024"
 description = "Keyboard-driven TUI to arrange and configure displays on sway"
-license = "MIT"
 readme = "README.md"
 keywords = ["sway", "wayland", "monitor", "display", "tui"]
 categories = ["command-line-utilities"]

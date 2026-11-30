@@ -105,7 +105,3 @@ docker run --rm -u "$(id -u):$(id -g)" -e CARGO_HOME=/src/.cargo-home \
 The binary only links against glibc, so the one built in the Debian-based image runs on any distro with the same or a newer glibc.
 
 To open it in its own terminal window, any launcher works, for example `foot -e sway-display-deck`.
-
-## License
-
-MIT
